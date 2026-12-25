@@ -1,0 +1,12 @@
+.pagina {
+  max-width: 33rem;
+}
+
+.panel {
+  display: grid;
+  gap: 1.5rem;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+}

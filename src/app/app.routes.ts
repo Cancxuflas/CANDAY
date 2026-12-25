@@ -1,30 +1,67 @@
-import { Routes } from "@angular/router";
-import { HomeComponent } from "./components/home/home.component";
-import { LoginComponent } from "./components/login/login.component";
-import { RouterOutlet } from "@angular/router";
-import { ContactoComponent } from "./components/contacto/contacto.component";
-import { AboutusComponent } from "./components/aboutus/aboutus.component";
-import { ProductosComponent } from "./components/productos/productos.component";
-import { Top5Component } from "./components/top5/top5.component";
-import { RegisterComponent } from "./components/register/register.component";
-import { FormulariopagoComponent } from "./components/formulariopago/formulariopago.component";
-import { NotfoundComponent } from "./components/notfound/notfound.component";
-import { DetalleProductoComponent } from "./components/detalle-producto/detalle-producto.component";
-import { CatalogoProductosComponent } from "./components/catalogo-productos/catalogo-productos.component";
-
-
+import { inject } from '@angular/core';
+import { Routes } from '@angular/router';
+import { Catalogo } from './nucleo/catalogo';
+import { Inicio } from './paginas/inicio';
 
 export const routes: Routes = [
-    { path: 'home', component: HomeComponent},
-    { path: 'login', component: LoginComponent},
-    { path: 'register', component: RegisterComponent},
-    { path: 'contacto', component: ContactoComponent},
-    { path: 'aboutus', component: AboutusComponent},
-    { path: 'productos', component: ProductosComponent},
-    { path: 'top5', component: Top5Component},
-    { path: 'formulariopago', component: FormulariopagoComponent},
-    { path: 'catalogo', component: CatalogoProductosComponent },
-    { path: 'detalle/:id', component: DetalleProductoComponent },
-    { path: '', redirectTo: '/home', pathMatch: 'full'},
-    { path: '**', component: NotfoundComponent }
+  { path: '', pathMatch: 'full', component: Inicio, title: 'Canday · Tu tienda de chuches online' },
+  {
+    path: 'productos',
+    title: 'Productos · Canday',
+    loadComponent: () => import('./paginas/productos').then((m) => m.Productos),
+  },
+  {
+    path: 'productos/:id',
+    title: (ruta) => {
+      const p = inject(Catalogo).porId(ruta.paramMap.get('id')!);
+      return `${p ? `${p.nombre} (${p.marca})` : 'Producto no encontrado'} · Canday`;
+    },
+    loadComponent: () => import('./paginas/detalle').then((m) => m.Detalle),
+  },
+  {
+    path: 'top',
+    title: 'Top 3 · Canday',
+    loadComponent: () => import('./paginas/top').then((m) => m.Top),
+  },
+  {
+    path: 'nosotros',
+    title: 'Sobre nosotros · Canday',
+    loadComponent: () => import('./paginas/nosotros').then((m) => m.Nosotros),
+  },
+  {
+    path: 'contacto',
+    title: 'Contacto · Canday',
+    loadComponent: () => import('./paginas/contacto').then((m) => m.Contacto),
+  },
+  {
+    path: 'carrito',
+    title: 'Tu carrito · Canday',
+    loadComponent: () => import('./paginas/carrito').then((m) => m.PaginaCarrito),
+  },
+  {
+    path: 'login',
+    title: 'Iniciar sesión · Canday',
+    loadComponent: () => import('./paginas/login').then((m) => m.Login),
+  },
+  {
+    path: 'registro',
+    title: 'Crear cuenta · Canday',
+    loadComponent: () => import('./paginas/registro').then((m) => m.Registro),
+  },
+
+  // Direcciones de la versión anterior
+  { path: 'home', redirectTo: '' },
+  { path: 'catalogo', redirectTo: 'productos' },
+  // Los productos numerados ya no existen: se enseña el catálogo.
+  { path: 'detalle/:id', redirectTo: 'productos' },
+  { path: 'top5', redirectTo: 'top' },
+  { path: 'aboutus', redirectTo: 'nosotros' },
+  { path: 'formulariopago', redirectTo: 'carrito' },
+  { path: 'register', redirectTo: 'registro' },
+
+  {
+    path: '**',
+    title: 'Página no encontrada · Canday',
+    loadComponent: () => import('./paginas/no-encontrada').then((m) => m.NoEncontrada),
+  },
 ];

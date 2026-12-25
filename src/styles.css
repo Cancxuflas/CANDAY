@@ -1,1 +1,261 @@
-/* You can add global styles to this file, and also import other style files */
+@import '@fontsource/bagel-fat-one/latin-400.css';
+@import '@fontsource-variable/figtree';
+
+:root {
+  color-scheme: light;
+
+  /* Colores tomados del logo */
+  --tinta: #26101f;
+  --tinta-suave: #6d5264;
+  --papel: #fff;
+  --fondo: #fff1f6;
+  --linea: #f3cfde;
+  --rosa: #d61a5b;
+  --rosa-oscuro: #ad0f46;
+  --rosa-texto: #d61a5b;
+  --error: #ad0f46;
+  --nota: #fff3c9;
+  --tinta-fija: #26101f; /* sobre colores vivos, no cambia con el tema */
+  --fuerte: #26101f;
+  --fuerte-activo: #47243b;
+  --pie: #26101f;
+  --naranja: #ff9d2e;
+  --cian: #3cc9dc;
+  --lima: #a8d53f;
+  --amarillo: #ffd23f;
+  --chicle: #ff8fb8;
+  --lila: #c3b1f7;
+
+  --titular: 'Bagel Fat One', system-ui, sans-serif;
+  --texto: 'Figtree Variable', system-ui, sans-serif;
+
+  --radio: 1.75rem;
+  --radio-s: 0.875rem;
+  --ancho: 76rem;
+  --margen: clamp(1rem, 4vw, 2.5rem);
+  --seccion: clamp(3.5rem, 8vw, 6.5rem);
+  --muelle: cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+
+:root[data-tema='oscuro'] {
+  color-scheme: dark;
+  --tinta: #fbeaf2;
+  --tinta-suave: #ceb4c4;
+  --papel: #2c1625;
+  --fondo: #1a0b15;
+  --linea: #5b3b50;
+  --rosa-texto: #ff86b0;
+  --error: #ff9dbe;
+  --nota: #4a3810;
+  --fuerte: #54304a;
+  --fuerte-activo: #6b4160;
+  --pie: #10060c;
+}
+
+[data-categoria='gominolas'] { --tono: var(--lima); }
+[data-categoria='chocolate'] { --tono: var(--naranja); }
+[data-categoria='caramelos'] { --tono: var(--cian); }
+[data-categoria='regaliz'] { --tono: var(--chicle); }
+[data-categoria='chicles'] { --tono: var(--amarillo); }
+[data-categoria='sin-azucar'] { --tono: var(--lila); }
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  overflow-y: scroll;
+}
+
+body {
+  background: var(--fondo);
+  color: var(--tinta);
+  font: 400 1.0625rem/1.6 var(--texto);
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--titular);
+  font-weight: 400;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); }
+h2 { font-size: clamp(1.9rem, 4vw, 2.9rem); }
+h3 { font-size: 1.35rem; line-height: 1.15; }
+p { text-wrap: pretty; }
+a { color: inherit; }
+ul, ol { list-style: none; padding: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+
+:focus-visible {
+  outline: 3px solid var(--tinta);
+  outline-offset: 3px;
+}
+
+.contenedor {
+  width: min(100%, calc(var(--ancho) + 2 * var(--margen)));
+  margin-inline: auto;
+  padding-inline: var(--margen);
+}
+
+.pagina {
+  padding-block: clamp(2rem, 5vw, 4rem) var(--seccion);
+}
+
+.entradilla {
+  color: var(--tinta-suave);
+  font-size: 1.2rem;
+  max-width: 38rem;
+}
+
+.cabeza {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: clamp(1.75rem, 4vw, 3rem);
+}
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16.5rem), 1fr));
+  gap: 1.5rem;
+
+  @media (max-width: 36rem) {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+  }
+}
+
+.panel {
+  background: var(--papel);
+  border-radius: var(--radio);
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.solo-lector {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Botones */
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  padding: 0.6rem 1.5rem;
+  border: 0;
+  border-radius: 99rem;
+  background: var(--rosa);
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.15s, scale 0.25s var(--muelle);
+
+  &:hover { background: var(--rosa-oscuro); }
+  &:active { scale: 0.96; }
+}
+
+.boton-tinta {
+  background: var(--fuerte);
+  &:hover { background: var(--fuerte-activo); }
+}
+
+.boton-claro {
+  background: #fff;
+  color: var(--tinta-fija);
+  &:hover { background: var(--amarillo); }
+}
+
+.boton-suave {
+  background: var(--fondo);
+  color: var(--tinta);
+  &:hover { background: var(--linea); }
+}
+
+.boton-texto {
+  background: none;
+  border: 0;
+  padding: 0.5rem 0;
+  color: var(--rosa-texto);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+
+  &:hover { color: var(--tinta); }
+}
+
+/* Formularios */
+.formulario {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.campo {
+  display: grid;
+  gap: 0.35rem;
+  align-content: start;
+
+  > label { font-weight: 650; }
+
+  > :is(input, select, textarea) {
+    width: 100%;
+    min-height: 3.25rem;
+    padding: 0.65rem 1rem;
+    border: 2px solid var(--linea);
+    border-radius: var(--radio-s);
+    background: var(--papel);
+    transition: border-color 0.15s;
+
+    &:hover { border-color: var(--chicle); }
+    &:focus-visible { border-color: var(--rosa); outline: 3px solid #d61a5b33; outline-offset: 0; }
+    &[aria-invalid='true'] { border-color: var(--error); }
+  }
+
+  > textarea { resize: vertical; min-height: 9rem; }
+}
+
+.nota {
+  padding: 0.85rem 1.1rem;
+  border-radius: var(--radio-s);
+  background: var(--nota);
+  font-size: 0.95rem;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.18s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after,
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+  }
+}

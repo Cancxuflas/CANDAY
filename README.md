@@ -1,59 +1,37 @@
-# MyFirstApp
+# Canday 🍬
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.8.
+Tienda de chuches online hecha con Angular 22: catálogo con búsqueda y filtros, ficha de producto, carrito persistente y proceso de compra.
 
-## Development server
+> Es una demostración sin servidor. La compra, el contacto y el acceso validan los datos, pero no cobran, no envían nada ni autentican a nadie.
 
-To start a local development server, run:
+## Empezar
 
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Requiere Node 24.15 o superior (también 22.22.3+ o 26+).
 
 ```bash
-ng generate component component-name
+npm install
+npm start        # http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+| Comando         | Qué hace                                             |
+| --------------- | ---------------------------------------------------- |
+| `npm start`     | Servidor de desarrollo                               |
+| `npm test`      | Pruebas con Vitest                                   |
+| `npm run build` | Web estática prerenderizada en `dist/canday/browser` |
 
-```bash
-ng generate --help
+## Estructura
+
+```
+public/img/        Logo y fotos de producto (WebP)
+src/styles.css     Colores, tipografía y piezas comunes
+src/app/nucleo/    Datos y estado: catálogo, carrito, sesión, avisos
+src/app/ui/        Componentes compartidos
+src/app/paginas/   Una página por ruta
 ```
 
-## Building
+- **Añadir un producto:** edita `src/app/nucleo/productos.json` y pon su imagen cuadrada en `public/img/chuches/<id>.webp`. Con `"top": 1`, `2` o `3` entra en el Top 3 de su categoría.
+- **Conectar un backend:** los puntos de enlace son las `action` de los formularios en `carrito.ts`, `contacto.ts`, `login.ts` y `registro.ts`.
 
-To build the project run:
+## Fotos y marcas
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Proyecto personal, solo para uso local. Las fotos y las marcas son de sus propietarios; productos, precios y fotos se tomaron en diciembre de 2026 de lacasadelasgolosinas.com y tienda.mercadona.es. Antes de publicar la web habría que sustituirlas o pedir permiso.

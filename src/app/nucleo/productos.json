@@ -1,0 +1,590 @@
+[
+  {
+    "id": "haribo-ositos-de-oro",
+    "marca": "Haribo",
+    "nombre": "Ositos de Oro",
+    "descripcion": "Los ositos de goma de siempre, con sabores de frutas.",
+    "precio": 7.2,
+    "formato": "Bolsa de 1 kg",
+    "gramos": 1000,
+    "categoria": "gominolas",
+    "top": 1
+  },
+  {
+    "id": "trolli-pizzas",
+    "marca": "Trolli",
+    "nombre": "Pizzas",
+    "descripcion": "Porciones de pizza en gominola, con varios sabores y colores.",
+    "precio": 6.95,
+    "formato": "Bolsa de 1 kg + 10 % gratis",
+    "categoria": "gominolas",
+    "top": 2
+  },
+  {
+    "id": "fini-fresas-salvajes",
+    "marca": "Fini",
+    "nombre": "Fresas Salvajes",
+    "descripcion": "Fresas de gominola con acabado brillo.",
+    "precio": 11.4,
+    "formato": "Bolsa de 250 uds.",
+    "categoria": "gominolas",
+    "top": 3
+  },
+  {
+    "id": "haribo-favoritos-red-white",
+    "marca": "Haribo",
+    "nombre": "Favoritos Red & White",
+    "descripcion": "Surtido de gominolas y espumas en rojo y blanco.",
+    "precio": 5.2,
+    "formato": "Tarrina de 500 g",
+    "gramos": 500,
+    "categoria": "gominolas"
+  },
+  {
+    "id": "haribo-funky-mix",
+    "marca": "Haribo",
+    "nombre": "Funky Mix",
+    "descripcion": "Surtido de gominolas y regaliz para compartir.",
+    "precio": 5.2,
+    "formato": "Tarrina de 500 g",
+    "gramos": 500,
+    "categoria": "gominolas"
+  },
+  {
+    "id": "haribo-happy-cola",
+    "marca": "Haribo",
+    "nombre": "Happy Cola",
+    "descripcion": "Botellitas de gominola con sabor a cola.",
+    "precio": 16.25,
+    "formato": "Caja de 18 bolsas de 100 g",
+    "gramos": 1800,
+    "categoria": "gominolas"
+  },
+  {
+    "id": "haribo-starmix",
+    "marca": "Haribo",
+    "nombre": "Starmix",
+    "descripcion": "Ositos, huevos, colas y corazones en una misma bolsa.",
+    "precio": 16.25,
+    "formato": "Caja de 18 bolsas de 90 g",
+    "gramos": 1620,
+    "categoria": "gominolas"
+  },
+  {
+    "id": "haribo-delfines-azules",
+    "marca": "Haribo",
+    "nombre": "Delfines Azules",
+    "descripcion": "Delfines de gominola azul con la barriga blanca.",
+    "precio": 6.85,
+    "formato": "Bolsa de 1 kg",
+    "gramos": 1000,
+    "categoria": "gominolas"
+  },
+  {
+    "id": "haribo-dinosaurios-pika",
+    "marca": "Haribo",
+    "nombre": "Dinosaurios Pika",
+    "descripcion": "Dinosaurios de colores con cobertura ácida.",
+    "precio": 7.5,
+    "formato": "Bolsa de 1 kg",
+    "gramos": 1000,
+    "categoria": "gominolas"
+  },
+  {
+    "id": "haribo-chamallows",
+    "marca": "Haribo",
+    "nombre": "Chamallows Tubular",
+    "descripcion": "Nubes blandas en forma de tubo, rosas y blancas.",
+    "precio": 16.25,
+    "formato": "Caja de 18 bolsas de 90 g",
+    "gramos": 1620,
+    "categoria": "gominolas"
+  },
+  {
+    "id": "fini-moras",
+    "marca": "Fini",
+    "nombre": "Moras",
+    "descripcion": "Moras rojas y negras cubiertas de bolitas crujientes.",
+    "precio": 12.4,
+    "formato": "Bolsa de 250 uds.",
+    "categoria": "gominolas"
+  },
+  {
+    "id": "trolli-mini-burger",
+    "marca": "Trolli",
+    "nombre": "Mini Burger",
+    "descripcion": "Hamburguesas de gominola por capas, envueltas una a una.",
+    "precio": 18.25,
+    "formato": "Tarro de 90 uds.",
+    "categoria": "gominolas"
+  },
+  {
+    "id": "trolli-hot-dog",
+    "marca": "Trolli",
+    "nombre": "Hot Dog",
+    "descripcion": "Perritos calientes de gominola, envueltos uno a uno.",
+    "precio": 14.95,
+    "formato": "Bote de 60 uds.",
+    "categoria": "gominolas"
+  },
+  {
+    "id": "trolli-pulpos-brillo",
+    "marca": "Trolli",
+    "nombre": "Pulpos Brillo",
+    "descripcion": "Pulpos de gominola de varios colores, con ocho patas para morder.",
+    "precio": 6.95,
+    "formato": "Bolsa de 1 kg",
+    "gramos": 1000,
+    "categoria": "gominolas"
+  },
+  {
+    "id": "trolli-original-hits",
+    "marca": "Trolli",
+    "nombre": "The Original Hits",
+    "descripcion": "Surtido de los clásicos de Trolli en formato mini.",
+    "precio": 2.5,
+    "formato": "Bolsa de 200 g",
+    "gramos": 200,
+    "categoria": "gominolas"
+  },
+  {
+    "id": "vidal-fresas-silvestres",
+    "marca": "Vidal",
+    "nombre": "Fresas Silvestres",
+    "descripcion": "Fresas de gominola en rojo y verde.",
+    "precio": 11.4,
+    "formato": "Bolsa de 250 uds.",
+    "categoria": "gominolas"
+  },
+  {
+    "id": "vidal-rellenolas-osos",
+    "marca": "Vidal",
+    "nombre": "Rellenolas Osos",
+    "descripcion": "Osos de espuma y gominola con relleno.",
+    "precio": 8.75,
+    "formato": "Caja de 75 uds.",
+    "categoria": "gominolas"
+  },
+  {
+    "id": "chupa-chups-margaritas",
+    "marca": "Chupa Chups",
+    "nombre": "Margaritas",
+    "descripcion": "Gominolas con forma de margarita, el logo de la marca.",
+    "precio": 1.65,
+    "formato": "Bolsa de 150 g",
+    "gramos": 150,
+    "categoria": "gominolas"
+  },
+  {
+    "id": "ferrero-rocher",
+    "marca": "Ferrero",
+    "nombre": "Ferrero Rocher",
+    "descripcion": "Bombones de avellana con barquillo crujiente y chocolate con leche.",
+    "precio": 5.95,
+    "formato": "Caja de 200 g",
+    "gramos": 200,
+    "categoria": "chocolate",
+    "top": 1
+  },
+  {
+    "id": "lacasitos",
+    "marca": "Lacasa",
+    "nombre": "Lacasitos",
+    "descripcion": "Grageas de chocolate con leche de colores.",
+    "precio": 3.55,
+    "formato": "Bolsa de 150 g",
+    "gramos": 150,
+    "categoria": "chocolate",
+    "top": 2
+  },
+  {
+    "id": "conguitos",
+    "marca": "Lacasa",
+    "nombre": "Conguitos Original",
+    "descripcion": "Cacahuetes recubiertos de chocolate negro.",
+    "precio": 4.65,
+    "formato": "Bolsa de 200 g",
+    "gramos": 200,
+    "categoria": "chocolate",
+    "top": 3
+  },
+  {
+    "id": "milka-leche",
+    "marca": "Milka",
+    "nombre": "Chocolate con leche",
+    "descripcion": "La tableta de chocolate con leche de la vaca lila.",
+    "precio": 1.25,
+    "formato": "Tableta de 150 g",
+    "gramos": 150,
+    "categoria": "chocolate"
+  },
+  {
+    "id": "lindt-lindor",
+    "marca": "Lindt",
+    "nombre": "Lindor con leche",
+    "descripcion": "Bombones de chocolate con leche con el interior muy cremoso.",
+    "precio": 6.8,
+    "formato": "Caja de 200 g",
+    "gramos": 200,
+    "categoria": "chocolate"
+  },
+  {
+    "id": "nestle-caja-roja",
+    "marca": "Nestlé",
+    "nombre": "Caja Roja",
+    "descripcion": "Surtido de bombones para regalar o para la sobremesa.",
+    "precio": 5.25,
+    "formato": "Caja de 198 g",
+    "gramos": 198,
+    "categoria": "chocolate"
+  },
+  {
+    "id": "nestle-extrafino",
+    "marca": "Nestlé",
+    "nombre": "Extrafino con leche",
+    "descripcion": "Chocolate con leche extrafino.",
+    "precio": 1.5,
+    "formato": "Tableta de 125 g",
+    "gramos": 125,
+    "categoria": "chocolate"
+  },
+  {
+    "id": "valor-leche-almendras",
+    "marca": "Valor",
+    "nombre": "Leche con almendras",
+    "descripcion": "Chocolate con leche con almendras enteras.",
+    "precio": 4.95,
+    "formato": "Tableta de 250 g",
+    "gramos": 250,
+    "categoria": "chocolate"
+  },
+  {
+    "id": "kit-kat",
+    "marca": "Nestlé",
+    "nombre": "Kit Kat",
+    "descripcion": "Barritas de barquillo cubiertas de chocolate con leche.",
+    "precio": 2.15,
+    "formato": "Pack de 3, 124,5 g",
+    "gramos": 124.5,
+    "categoria": "chocolate"
+  },
+  {
+    "id": "mms-cacahuete",
+    "marca": "M&M's",
+    "nombre": "M&M's Cacahuete",
+    "descripcion": "Cacahuetes con chocolate y una capa crujiente de colores.",
+    "precio": 2.95,
+    "formato": "Bolsa de 200 g",
+    "gramos": 200,
+    "categoria": "chocolate"
+  },
+  {
+    "id": "snickers",
+    "marca": "Mars",
+    "nombre": "Snickers",
+    "descripcion": "Chocolate con leche, caramelo, turrón y cacahuetes.",
+    "precio": 2.75,
+    "formato": "Pack de 3 barritas",
+    "categoria": "chocolate"
+  },
+  {
+    "id": "twix",
+    "marca": "Mars",
+    "nombre": "Twix",
+    "descripcion": "Galleta con caramelo bañada en chocolate con leche.",
+    "precio": 2.9,
+    "formato": "Pack de 3 uds.",
+    "categoria": "chocolate"
+  },
+  {
+    "id": "mars",
+    "marca": "Mars",
+    "nombre": "Mars",
+    "descripcion": "Chocolate con leche, caramelo y turrón.",
+    "precio": 2.75,
+    "formato": "Pack de 3 barritas",
+    "categoria": "chocolate"
+  },
+  {
+    "id": "kinder-bueno",
+    "marca": "Kinder",
+    "nombre": "Kinder Bueno",
+    "descripcion": "Barquillo relleno de crema de leche y avellana.",
+    "precio": 29.95,
+    "formato": "Caja de 30 uds.",
+    "categoria": "chocolate"
+  },
+  {
+    "id": "pintarolas",
+    "marca": "Pintarolas",
+    "nombre": "Pintarolas",
+    "descripcion": "Disquitos de chocolate con leche de colores.",
+    "precio": 1.9,
+    "formato": "Bolsa de 200 g",
+    "gramos": 200,
+    "categoria": "chocolate"
+  },
+  {
+    "id": "sugus",
+    "marca": "Sugus",
+    "nombre": "Sugus surtidos",
+    "descripcion": "Caramelos masticables de varios sabores de fruta.",
+    "precio": 13.55,
+    "formato": "Bolsa de 1 kg",
+    "gramos": 1000,
+    "categoria": "caramelos",
+    "top": 1
+  },
+  {
+    "id": "peta-zetas-dips",
+    "marca": "Peta Zetas",
+    "nombre": "Dips + Tattoo",
+    "descripcion": "Piruleta para mojar en caramelo explosivo, con tatuaje de regalo.",
+    "precio": 19.5,
+    "formato": "Caja de 30 uds.",
+    "categoria": "caramelos",
+    "top": 2
+  },
+  {
+    "id": "palotes-fresa",
+    "marca": "Damel",
+    "nombre": "Palotes de fresa",
+    "descripcion": "Caramelo masticable de fresa, el de todos los quioscos.",
+    "precio": 10.75,
+    "formato": "Caja de 200 uds.",
+    "categoria": "caramelos",
+    "top": 3
+  },
+  {
+    "id": "chupa-chups-ramo",
+    "marca": "Chupa Chups",
+    "nombre": "Ramo de Chupa Chups",
+    "descripcion": "Diecinueve Chupa Chups montados como un ramo de flores.",
+    "precio": 7.5,
+    "formato": "Ramo de 19 uds.",
+    "categoria": "caramelos"
+  },
+  {
+    "id": "fiesta-piruletas",
+    "marca": "Fiesta",
+    "nombre": "Piruletas de cereza",
+    "descripcion": "Piruletas de corazón con sabor a cereza.",
+    "precio": 1.95,
+    "formato": "Bolsa de 7 uds.",
+    "categoria": "caramelos"
+  },
+  {
+    "id": "kojak-sandia",
+    "marca": "Fiesta",
+    "nombre": "Kojak de sandía",
+    "descripcion": "Caramelo con palo de sandía, relleno de chicle.",
+    "precio": 1.95,
+    "formato": "Bolsa de 7 uds.",
+    "categoria": "caramelos"
+  },
+  {
+    "id": "werthers-original",
+    "marca": "Werther's",
+    "nombre": "Werther's Original",
+    "descripcion": "Caramelos duros con sabor a nata.",
+    "precio": 17.95,
+    "formato": "Bolsa de 1 kg",
+    "gramos": 1000,
+    "categoria": "caramelos"
+  },
+  {
+    "id": "mentos-fruit",
+    "marca": "Mentos",
+    "nombre": "Mentos Fruit",
+    "descripcion": "Caramelos masticables con sabores de frutas.",
+    "precio": 19.5,
+    "formato": "Caja de 20 paquetes",
+    "categoria": "caramelos"
+  },
+  {
+    "id": "maoam-kracher",
+    "marca": "Maoam",
+    "nombre": "Kracher surtidos",
+    "descripcion": "Caramelo masticable con cobertura crujiente.",
+    "precio": 9.95,
+    "formato": "Bolsa de 1 kg",
+    "gramos": 1000,
+    "categoria": "caramelos"
+  },
+  {
+    "id": "skittles-fruits",
+    "marca": "Skittles",
+    "nombre": "Skittles Fruits",
+    "descripcion": "Caramelos de fruta masticables con cobertura crujiente.",
+    "precio": 15.75,
+    "formato": "Caja de 14 bolsas de 38 g",
+    "gramos": 532,
+    "categoria": "caramelos"
+  },
+  {
+    "id": "haribo-mega-torcidas",
+    "marca": "Haribo",
+    "nombre": "Mega Torcidas rojas",
+    "descripcion": "Regaliz rojo trenzado, largo y blando.",
+    "precio": 10.95,
+    "formato": "Caja de 200 uds.",
+    "categoria": "regaliz",
+    "top": 1
+  },
+  {
+    "id": "haribo-discos-regaliz",
+    "marca": "Haribo",
+    "nombre": "Discos de regaliz negro",
+    "descripcion": "Espirales de regaliz negro para desenrollar.",
+    "precio": 13.5,
+    "formato": "Caja de 2 kg",
+    "gramos": 2000,
+    "categoria": "regaliz",
+    "top": 2
+  },
+  {
+    "id": "fini-lenguas-multifruit",
+    "marca": "Fini",
+    "nombre": "Lenguas Multifruit",
+    "descripcion": "Lenguas ácidas de varios colores con sabor a frutas.",
+    "precio": 11.55,
+    "formato": "Caja de 200 uds.",
+    "categoria": "regaliz",
+    "top": 3
+  },
+  {
+    "id": "damel-cintas-arcoiris",
+    "marca": "Damel",
+    "nombre": "Cintas Arcoíris",
+    "descripcion": "Cintas de colores con azúcar ácido.",
+    "precio": 10.5,
+    "formato": "Caja de 210 uds.",
+    "categoria": "regaliz"
+  },
+  {
+    "id": "haribo-regaliz-oro",
+    "marca": "Haribo",
+    "nombre": "Regaliz Oro",
+    "descripcion": "Barritas de regaliz negro.",
+    "precio": 1.75,
+    "formato": "Bolsa de 10 sticks",
+    "categoria": "regaliz"
+  },
+  {
+    "id": "bubbaloo-tutti-frutti",
+    "marca": "Bubbaloo",
+    "nombre": "Tutti Frutti",
+    "descripcion": "Chicles con relleno líquido de tutti frutti.",
+    "precio": 6.95,
+    "formato": "Caja de 60 uds.",
+    "categoria": "chicles",
+    "top": 1
+  },
+  {
+    "id": "dubble-bubble-fresa",
+    "marca": "Dubble Bubble",
+    "nombre": "Dubble Bubble de fresa",
+    "descripcion": "Chicles de fresa para hacer globos.",
+    "precio": 5.5,
+    "formato": "Caja de 100 uds.",
+    "categoria": "chicles",
+    "top": 2
+  },
+  {
+    "id": "fini-melones",
+    "marca": "Fini",
+    "nombre": "Melones rellenos",
+    "descripcion": "Chicles con forma de melón rellenos de pica pica.",
+    "precio": 12.4,
+    "formato": "Bolsa de 250 uds.",
+    "categoria": "chicles",
+    "top": 3
+  },
+  {
+    "id": "trident-hierbabuena",
+    "marca": "Trident",
+    "nombre": "Láminas de hierbabuena",
+    "descripcion": "Chicles en lámina con sabor a hierbabuena.",
+    "precio": 17.5,
+    "formato": "Caja de 24 paquetes",
+    "categoria": "chicles"
+  },
+  {
+    "id": "orbit-hierbabuena",
+    "marca": "Orbit",
+    "nombre": "Grageas de hierbabuena",
+    "descripcion": "Chicles en gragea con sabor a hierbabuena.",
+    "precio": 20.9,
+    "formato": "Caja de 30 paquetes",
+    "categoria": "chicles"
+  },
+  {
+    "id": "mentos-chicle-tutti-frutti",
+    "marca": "Mentos",
+    "nombre": "Chicle Tutti Frutti",
+    "descripcion": "Chicles en gragea, en bote para el bolso o el coche.",
+    "precio": 13.75,
+    "formato": "Caja de 10 botes",
+    "categoria": "chicles"
+  },
+  {
+    "id": "chupa-chups-sin-azucar",
+    "marca": "Chupa Chups",
+    "nombre": "Chupa Chups sin azúcar",
+    "descripcion": "El caramelo con palo de siempre, en versión sin azúcar.",
+    "precio": 2.75,
+    "formato": "Bolsa de 6 uds.",
+    "categoria": "sin-azucar",
+    "top": 1
+  },
+  {
+    "id": "werthers-sin-azucar",
+    "marca": "Werther's",
+    "nombre": "Werther's Original sin azúcar",
+    "descripcion": "Caramelos con sabor a nata, sin azúcar.",
+    "precio": 2.15,
+    "formato": "Bolsa de 90 g",
+    "gramos": 90,
+    "categoria": "sin-azucar",
+    "top": 2
+  },
+  {
+    "id": "fiesta-piruletas-zero",
+    "marca": "Fiesta",
+    "nombre": "Piruletas Zero",
+    "descripcion": "Piruletas de corazón con sabor a cereza, sin azúcar.",
+    "precio": 1.95,
+    "formato": "Bolsa de 5 uds.",
+    "categoria": "sin-azucar",
+    "top": 3
+  },
+  {
+    "id": "damel-sour-mix",
+    "marca": "Damel",
+    "nombre": "Sour Mix 0 % azúcar",
+    "descripcion": "Gominolas ácidas surtidas, sin azúcar.",
+    "precio": 1.2,
+    "formato": "Bolsa de 90 g",
+    "gramos": 90,
+    "categoria": "sin-azucar"
+  },
+  {
+    "id": "pictolin",
+    "marca": "Pictolín",
+    "nombre": "Pictolín sin azúcar",
+    "descripcion": "Caramelos duros refrescantes, sin azúcar.",
+    "precio": 14.75,
+    "formato": "Bolsa de 1 kg",
+    "gramos": 1000,
+    "categoria": "sin-azucar"
+  },
+  {
+    "id": "happydent-clorofila",
+    "marca": "Happydent",
+    "nombre": "Chicles de clorofila",
+    "descripcion": "Chicles sin azúcar con sabor a clorofila.",
+    "precio": 9.95,
+    "formato": "Caja de 200 uds.",
+    "categoria": "sin-azucar"
+  }
+]
